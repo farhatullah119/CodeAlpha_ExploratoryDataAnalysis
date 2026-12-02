@@ -1,6 +1,7 @@
+streamlit
 pandas
 numpy
-scipy
-scikit-learn
 matplotlib
 seaborn
+scipy
+scikit-learn
