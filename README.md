@@ -1,4 +1,4 @@
-<h1 align="center">🔍 CodeAlpha Exploratory Data Analysis</h1>
+<h1 align="center"> CodeAlpha Exploratory Data Analysis</h1>
 <p align="center">
   A full EDA of the real-world <b>Wisconsin Diagnostic Breast Cancer</b> dataset:<br>
   questions first, then structure, quality checks, patterns, hypothesis tests and anomalies.
@@ -14,10 +14,10 @@
 
 ---
 
-## 🎯 Dataset
+##  Dataset
 **Wisconsin Diagnostic Breast Cancer (UCI)**: 569 patients, 30 measurements of cell nuclei computed from digitised images of fine-needle aspirates, labelled *benign* (357) or *malignant* (212). It is real clinical data, bundled with scikit-learn, so the project runs offline.
 
-## ❓ Questions asked first
+##  Questions asked first
 1. Is the data clean enough to analyse?
 2. How balanced are the two diagnoses?
 3. Which measurements differ most between malignant and benign tumours, and is that reliable?
@@ -25,7 +25,7 @@
 5. Are there unusual patients, and do they matter?
 6. What must be fixed before modelling?
 
-## 📌 Key findings
+##  Key findings
 | Area | Finding |
 |---|---|
 | **Quality** | 0 missing values, 0 duplicates, but **22 of 30** variables are strongly skewed and **21** variable pairs correlate above 0.9 |
@@ -37,7 +37,7 @@
 
 Full write-up with tables: **[outputs/EDA_REPORT.md](outputs/EDA_REPORT.md)**
 
-## 🖼 Gallery
+## Gallery
 <p align="center">
   <img src="figures/02_top_distributions.png" width="95%" alt="Top distributions">
 </p>
@@ -52,21 +52,21 @@ Full write-up with tables: **[outputs/EDA_REPORT.md](outputs/EDA_REPORT.md)**
   <img src="figures/05_data_quality.png" width="95%" alt="Skewness and outliers">
 </p>
 
-## 🧪 Methods
+##  Methods
 - **Structure:** dtypes, descriptive statistics, skewness, kurtosis.
 - **Quality:** missing values, duplicates, IQR outliers, correlation pairs, scale differences.
 - **Hypothesis tests:** Shapiro-Wilk (normality), Levene (variance), Mann-Whitney U (difference), rank-biserial correlation and Cohen's d (effect size), Holm correction for 30 tests.
 - **Patterns:** KDE distributions, clustered correlations, PCA.
 - **Anomalies:** Isolation Forest on standardised features.
 
-## 🚀 Run it
+##  Run it
 ```bash
 pip install -r requirements.txt
 python eda.py                                   # runs on the bundled dataset
 python eda.py --data your.csv --target label --positive yes --id id   # any two-class CSV
 ```
 
-## 🗂 Structure
+## Structure
 ```
 eda.py                  full analysis pipeline
 src/style.py            shared chart style
@@ -76,10 +76,10 @@ outputs/                EDA_REPORT.md, hypothesis_tests.csv, descriptive_statist
                         variable_types.csv, high_correlation_pairs.csv, flagged_anomalies.csv
 ```
 
-## ⚠️ Limitations
+##  Limitations
 Exploratory analysis only. Findings describe this one dataset of 569 patients and are **not a diagnostic tool**.
 
-## 📄 License
+##  License
 MIT, see [LICENSE](LICENSE).
 
 ---
